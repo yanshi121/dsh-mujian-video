@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Mujian",
+    "description": "A private screening room for DeepSeek Harness: browse a local video library organized by category and work folders, play series in order, edit metadata in the plugin record store only, add direct/HLS/WebDAV sources, and use a plugin-local ffmpeg.",
+    "detail": "docs/DETAIL.md"
+  }
+}

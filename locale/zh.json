@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "幕间 MUJIAN",
+    "description": "播放本地视频库与网络视频源的放映厅：视频库按分类与作品文件夹整理，支持系列连播、编辑元数据（只写插件记录库）、直链/HLS/WebDAV 源，以及插件本地 ffmpeg。",
+    "detail": "docs/DETAIL.md"
+  }
+}
