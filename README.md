@@ -1,5 +1,7 @@
 # 幕间 MUJIAN · DSH 视频播放插件
 
+仓库：[yanshi121/dsh-mujian-video](https://github.com/yanshi121/dsh-mujian-video) · 当前版本：**0.3.3**
+
 在 DeepSeek Harness 主区里镶着一个类 bilibili 的私人放映厅：左侧固定导航项「幕间」，主区里可以浏览本地视频库、看网络源、改元数据、接着上次继续看。
 
 - **本地视频库**：设置一个文件夹作为视频库（可为空）；首次设置时只创建 5 个空的内置分类文件夹（电视剧 / 动漫 / 电影 / 纪录片 / 综艺），视频库初始不含任何视频。
@@ -15,6 +17,20 @@
 ## 安装
 
 在 DSH 插件管理里安装本目录（或打包为 bundle）。本插件依赖 DSH 的 `web` 客户端能力（`@deepseek-ai/dsh-client-ui-renderer` / `layout` / `sidebar`）。
+
+## 界面截图
+
+| 首页 | 片库 |
+|---|---|
+| ![首页](assets/screenshots/01-home.png) | ![片库](assets/screenshots/02-library.png) |
+
+| 网络源 | 影视配置 · 资源站列表 |
+|---|---|
+| ![网络源](assets/screenshots/03-network-sources.png) | ![资源站列表](assets/screenshots/04-tvbox-sites.png) |
+
+![影视配置 · 片单](assets/screenshots/05-tvbox-catalog.png)
+
+截图来自真实 DeepSeek Harness 窗口中的「幕间」面板；网络源截图里的本机配置文件路径已打码为「（本机配置文件）」，片库截图里的本机视频库路径已替换为「本地路径」。
 
 ## 目录结构
 
@@ -49,6 +65,12 @@ dsh-mujian-video/
 ```bash
 node --test
 ```
+
+## 0.3.3 更新
+
+- 按 awesome-dsh-plugin 贡献指南补充仓库元数据：`package.json` 增加 `repository` / `homepage` / `bugs`，`files` 增加 `screenshots.json`、`assets`、`CHANGELOG.md`。
+- 新增 `screenshots.json` 与 `assets/screenshots/` 下 5 张真实面板截图（首页 / 片库 / 网络源 / 影视配置资源站列表 / 片单），以及 `assets/icon-180.png`、`assets/icon-512.png` 位图图标（由 `icon.svg` 渲染，`./icon` 仍导出 SVG）。
+- 仓库加上 `dsh-plugin` 等 topic，方便被插件目录发现；功能与行为无变化。
 
 ## 许可
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.3
+
+按 awesome-dsh-plugin 贡献指南补充仓库元数据与素材（功能无变化）：
+
+- `package.json` 升到 0.3.3，新增 `repository`（https://github.com/yanshi121/dsh-mujian-video.git）、`homepage`、`bugs`，`files` 增加 `screenshots.json`、`assets`、`CHANGELOG.md`；`dsh.bundle.patch` 与 `dsh-plugin` 关键词保持不变。
+- 新增 `screenshots.json`，登记 5 张真实 DSH 面板截图：`assets/screenshots/01-home.png`（首页）、`02-library.png`（片库）、`03-network-sources.png`（网络源）、`04-tvbox-sites.png`（影视配置资源站列表）、`05-tvbox-catalog.png`（片单）。
+- 新增位图图标 `assets/icon-180.png` 与 `assets/icon-512.png`（由 `icon.svg` 渲染，原 SVG 继续供插件 `./icon` 导出）。
+- 仓库增加 `dsh-plugin`、`deepseek-harness`、`dsh`、`cordis`、`video-player`、`mujian` topic。
+- README 增加仓库地址、界面截图与 0.3.3 更新说明；单元测试 30 例仍全部通过。
+
 ## 0.3.2
 
 修复 TVBox 资源站误标为可播放，并让插件外观跟随 Harness 主题：
